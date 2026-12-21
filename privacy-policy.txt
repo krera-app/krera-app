@@ -1,4 +1,4 @@
-Last Updated: July 11, 2026
+Last Updated: December 21, 2026
 
 Welcome to Krera.
 
@@ -122,8 +122,8 @@ We may update this Privacy Policy from time to time. Updated versions will be po
 12. Contact Us
 If you have questions about this Privacy Policy or wish to exercise your data rights, contact us at:
 Krera Support
-Email: support.Krera@gmail.com
-Website: https://Krera-11.vercel.app/
+Email: xarenax.app@gmail.com
+Website: https://krera-app.vercel.app/
 
 13. Consent
 By using Krera, you consent to this Privacy Policy and agree to its terms.
